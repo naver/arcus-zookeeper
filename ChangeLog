@@ -1,0 +1,20 @@
+# 2024-24-24 [version 1.13.5]
+## 🐣 New Features
+  - Add `ZOO_LOG_*` macros for arcus-c-client compatibility.
+  - Use a short connect timeout to try servers quickly.
+  - Add `zoo_forward_logs_to_syslog`
+  - Add functions to set, get ensemble list after init.
+  - Add zoo_version_str to return `ZOO_VERSION` for runtime library.
+  - Add release flag to show the version.
+## 🔧 Enhancements
+  - Fix compile warnings on Ubuntu 26.04.
+## ⚙️ Internal Changes
+  - Change 3.
+## 🐛 Bug Fixes
+## 📝 Documentation
+  - Add `zoo_sample_arcus.cfg`.
+## ✅ Testing
+  - Pin CI build runner to ubuntu-24.04.
+## ⬆️ Dependency Upgrades
+  - Change 7.
+

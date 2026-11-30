@@ -22,7 +22,7 @@
 extern "C" {
 #endif
 
-#define ZOO_VERSION "3.8.8"
+#define ZOO_VERSION "3.8.8-p1"
 
 #ifdef __cplusplus
 }
